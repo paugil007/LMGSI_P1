@@ -1,25 +1,149 @@
-nav { display: flex; justify-content: space-between; align-items: center; }
-nav ul { display: flex; gap: 32px; }
-.resultats { display: flex; gap: 24px; }
-.targeta { flex: 1; }
 
-/* ====================================================================*/
-
-
-
-h1, h2 {
-  font-family: "Bebas Neue", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
+nav ul {
+    display: flex;
+    gap: 32px;
+}
+
+.resultats {
+    display: flex;
+    gap: 24px;
+}
+
+.targeta {
+    flex: 1;
+}
+
+/* ===== ELS VOSTRES ESTILS ===== */
+
 * {
+    box-sizing: border-box;
     font-family: "Work Sans", sans-serif;
     font-optical-sizing: auto;
-    font-weight: <weight>;
+    font-weight: 400;
     font-style: normal;
 }
 
-.results article img{
+body {
+    margin: 0;
+    background-color: white;
+    color: #111;
+}
+
+h1, h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#032541;
+    padding: 12px 40px;
+}
+
+header img {
     display: block;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+
+
+.buscador {
+    background-color: ;
+    color: white;
+    text-align: center;
+    padding: 48px 24px 64px;
+}
+
+
+.buscador form {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.buscador label {
+    width: 1px;
+    height: 1px;
+}
+
+.buscador input[type="search"] {
+    width: 70%;
+    flex: 1;
+    color: white;
+    padding: 14px 18px;
+    font-family: "Work Sans", sans-serif;
+}
+
+
+.buscador button {
+    border: 0;
+    border-radius: 0 6px 6px 0;
+    padding: 0 26px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 700;
+}
+
+.buscador button:hover {
+    background-color: #12c5ef;
+}
+
+.pelicules {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 44px 40px 48px;
+}
+
+.pelicules h2 {
+    margin: 0 0 18px;
+    font-family: "Work Sans", sans-serif;
+}
+
+
+
+.targeta {
+    min-width: 0;
+    color: white;
+    border-radius: 5px;
+}
+
+
+
+
+.targeta h3 {
+    margin: 0;
+    padding: 10px 12px 0;
+    color: white;
+}
+
+.targeta p {
+    margin: 2px 0 0;
+    padding: 0 12px 12px;
+}
+
+footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 40px;
+    background-color: #032541;
+    color: #d3e0eb;
+    font-size: 0.75rem;
+}
+
+footer p {
+    margin: 4px 0;
 }
